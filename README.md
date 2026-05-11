@@ -26,6 +26,7 @@ cp .env.example .env
 php artisan key:generate
 php artisan serve
 ```
+Na Windowsie dodatkowo potrzebny cacert.pem (z https://curl.se/ca/cacert.pem) wskazany w php.ini przez curl.cainfo i openssl.cafile, inaczej HTTPS do Petstore'a wywala się na cURL error 60.
 
 ## Notatki
 
